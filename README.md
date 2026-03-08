@@ -13,6 +13,7 @@ This project involved customization of a WooCommerce-based eCommerce website for
 - Custom styling and UI improvements
 - Theme customization
 - Performance and usability improvements
+- Multi currency functionality setup for worldwide user.
 
 ## Technologies Used
 
